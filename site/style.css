@@ -1,0 +1,63 @@
+:root {
+  --scarlet: #A6192E;
+  --scarlet-dark: #7d1222;
+  --ink: #1d1f23;
+  --ink-2: #555b65;
+  --line: #e3e5e8;
+  --bg: #ffffff;
+  --bg-2: #f6f6f7;
+  --loss: #8a8f98;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); }
+a { color: var(--scarlet); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.top { background: var(--scarlet); color: #fff; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; min-height: 60px; }
+.brand { color: #fff; display: flex; align-items: center; gap: 10px; font-size: 18px; }
+.brand:hover { text-decoration: none; }
+.mark { background: #fff; color: var(--scarlet); font-weight: 800; width: 34px; height: 34px; border-radius: 6px; display: grid; place-items: center; font-family: Georgia, serif; font-size: 22px; }
+nav a { color: #fff; margin-left: 18px; font-weight: 500; opacity: .9; }
+nav a.on { opacity: 1; border-bottom: 2px solid #fff; padding-bottom: 2px; }
+h1 { font-size: 28px; margin: 28px 0 4px; }
+h2 { font-size: 20px; margin: 32px 0 10px; }
+h3 { font-size: 15px; margin: 0 0 8px; }
+.muted { color: var(--ink-2); }
+.small { font-size: 13px; }
+footer { padding: 40px 20px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 18px 0; }
+.tile { background: var(--bg-2); border-radius: 10px; padding: 14px 16px; }
+.tile .label { font-size: 13px; color: var(--ink-2); }
+.tile .value { font-size: 26px; font-weight: 650; margin-top: 2px; }
+.tile .sub { font-size: 12px; color: var(--ink-2); }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 14px 0 6px; }
+.tabs a { padding: 6px 12px; border-radius: 999px; background: var(--bg-2); color: var(--ink); font-size: 14px; }
+.tabs a.on { background: var(--scarlet); color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { padding: 5px 8px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 600; color: var(--ink-2); font-size: 12px; text-transform: uppercase; letter-spacing: .02em; }
+th.l, td.l { text-align: left; white-space: normal; }
+td.rk { color: var(--ink-2); width: 2.5em; }
+tr.new td { background: #fbeef0; }
+tr.tot td { font-weight: 650; border-top: 2px solid var(--ink-2); }
+.scroll { overflow-x: auto; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 4px; background: var(--scarlet); color: #fff; margin-left: 4px; vertical-align: middle; }
+.badge.gray { background: var(--bg-2); color: var(--ink-2); }
+input.search { padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: 15px; width: 100%; max-width: 360px; }
+.cols { columns: 4 200px; column-gap: 24px; font-size: 14px; }
+.cols a { display: block; padding: 2px 0; break-inside: avoid; }
+.chart { width: 100%; height: auto; display: block; }
+.chart .grid line { stroke: var(--line); stroke-width: 1; }
+.chart text { fill: var(--ink-2); font-size: 11px; }
+.chart .hit { fill: transparent; cursor: default; }
+.chart .hit:hover + .bar, .chart .bar.hl { opacity: .75; }
+#tip { position: fixed; pointer-events: none; background: #1d1f23; color: #fff; font-size: 12.5px; padding: 6px 9px; border-radius: 6px; opacity: 0; transition: opacity .08s; z-index: 10; max-width: 260px; }
+.alert { border-left: 4px solid var(--scarlet); background: #fbeef0; padding: 10px 14px; border-radius: 6px; margin: 6px 0; font-size: 14px; }
+.key { display: inline-flex; align-items: center; gap: 6px; margin-right: 14px; font-size: 12.5px; color: var(--ink-2); }
+.key i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+@media (max-width: 640px) { nav a { margin-left: 10px; font-size: 14px; } h1 { font-size: 23px; } }

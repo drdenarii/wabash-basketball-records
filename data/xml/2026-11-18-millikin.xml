@@ -1,0 +1,598 @@
+<bbgame source="Genius sports" version="0.0.1" generated="Dec 1, 2026">
+  <venue gameid="MIL-U-Wabash" visid="MIL-U" visname="Millikin" homeid="Wabash" homename="Wabash" date="11/18/2026" location="Chadwick Court, Crawfordsville, IN" time="7:00 pm" attend="213" leaguegame="N" neutralgame="N" nitegame="Y" postseason="N" schednote="">
+    <officials text="Luke Deering, Nate Boudreaux, Michael Kelso"/>
+    <rules prds="2" minutes="20" minutesot="5" fouls="5" qh="H"/>
+  </venue>
+  <status complete="Y" manualbox="Y"/>
+  <team vh="V" id="MIL-U" code="424" name="Millikin" record="2-2,0-0 CCIW">
+    <linescore line="26, 33" score="59">
+      <lineprd prd="1" score="26"/>
+      <lineprd prd="2" score="33"/>
+    </linescore>
+    <totals>
+      <stats fgm="20" fga="58" fgm3="5" fga3="26" ftm="14" fta="21" tp="59" blk="8" stl="3" ast="7" min="200" oreb="14" dreb="22" treb="36" pf="17" tf="0" to="10" dq="0" deadball="5,0"/>
+      <special vh="V" pts_to="10" pts_ch2="14" pts_paint="30" pts_fastb="6" pts_bench="10" ties="0" leads="0"/>
+    </totals>
+    <player uni="00" code="00" name="May,Damontae" checkname="MAY,DAMONTAE" gp="1" pos="G">
+      <stats fgm="0" fga="4" fgm3="0" fga3="3" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="23" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0"/>
+    </player>
+    <player uni="01" code="01" name="Aydelott,Jacob" checkname="AYDELOTT,JACOB" gp="1" pos="G">
+      <stats fgm="2" fga="5" fgm3="0" fga3="1" ftm="0" fta="2" tp="4" blk="2" stl="1" ast="1" min="20" oreb="0" dreb="2" treb="2" pf="2" tf="0" to="2" dq="0"/>
+    </player>
+    <player uni="04" code="04" name="Winkler,Ian" checkname="WINKLER,IAN" gp="1" gs="1" pos="G">
+      <stats fgm="2" fga="5" fgm3="2" fga3="3" ftm="0" fta="0" tp="6" blk="1" stl="0" ast="1" min="23" oreb="0" dreb="0" treb="0" pf="3" tf="0" to="3" dq="0"/>
+    </player>
+    <player uni="08" code="08" name="Noyes,McGrady" checkname="NOYES,MCGRADY" gp="1" gs="1" pos="G">
+      <stats fgm="1" fga="4" fgm3="0" fga3="2" ftm="1" fta="2" tp="3" blk="1" stl="0" ast="1" min="18" oreb="0" dreb="1" treb="1" pf="4" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="10" code="10" name="Phillips,Braden" checkname="PHILLIPS,BRADEN" gp="0" pos="F"/>
+    <player uni="11" code="11" name="Tyus,Ryheem" checkname="TYUS,RYHEEM" gp="1" gs="1" pos="F">
+      <stats fgm="4" fga="9" fgm3="0" fga3="1" ftm="6" fta="8" tp="14" blk="0" stl="1" ast="1" min="37" oreb="5" dreb="9" treb="14" pf="2" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="12" code="12" name="Newsome,Bryce" checkname="NEWSOME,BRYCE" gp="0" pos="C"/>
+    <player uni="14" code="14" name="Henson,Wyatt" checkname="HENSON,WYATT" gp="1" pos="F">
+      <stats fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="15" code="15" name="Stipp,Eli" checkname="STIPP,ELI" gp="1" pos="C">
+      <stats fgm="0" fga="1" fgm3="0" fga3="0" ftm="3" fta="4" tp="3" blk="0" stl="0" ast="0" min="11" oreb="0" dreb="4" treb="4" pf="1" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="21" code="21" name="Stellwagen,Jacob" checkname="STELLWAGEN,JACOB" gp="1" pos="G">
+      <stats fgm="1" fga="8" fgm3="1" fga3="7" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="10" oreb="2" dreb="0" treb="2" pf="2" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="22" code="22" name="Nichols,Caden" checkname="NICHOLS,CADEN" gp="1" gs="1" pos="G">
+      <stats fgm="4" fga="11" fgm3="2" fga3="7" ftm="0" fta="0" tp="10" blk="4" stl="1" ast="1" min="28" oreb="1" dreb="4" treb="5" pf="0" tf="0" to="4" dq="0"/>
+    </player>
+    <player uni="23" code="23" name="Lane,Coby" checkname="LANE,COBY" gp="0" pos="G"/>
+    <player uni="24" code="24" name="Hardesty,David" checkname="HARDESTY,DAVID" gp="0" pos="G"/>
+    <player uni="25" code="25" name="Provance,Lane" checkname="PROVANCE,LANE" gp="0" pos="C"/>
+    <player uni="32" code="32" name="Origliasso,Pat" checkname="ORIGLIASSO,PAT" gp="1" gs="1" pos="C">
+      <stats fgm="6" fga="10" fgm3="0" fga3="2" ftm="4" fta="5" tp="16" blk="0" stl="0" ast="1" min="28" oreb="3" dreb="1" treb="4" pf="1" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="33" code="33" name="Gutzler,Jackson" checkname="GUTZLER,JACKSON" gp="0" pos="G"/>
+    <player uni="TM" code="TM" name="TEAM" checkname="TEAM" gp="1">
+      <stats oreb="3" dreb="1" treb="4" pf="0" tf="0" to="0" dq="0"/>
+    </player>
+  </team>
+  <team vh="H" id="Wabash" code="747" name="Wabash" record="3-1,0-0 NCAC">
+    <linescore line="36, 36" score="72">
+      <lineprd prd="1" score="36"/>
+      <lineprd prd="2" score="36"/>
+    </linescore>
+    <totals>
+      <stats fgm="26" fga="59" fgm3="10" fga3="30" ftm="10" fta="14" tp="72" blk="3" stl="5" ast="16" min="200" oreb="12" dreb="26" treb="38" pf="16" tf="0" to="10" dq="0" deadball="3,0"/>
+      <special vh="H" pts_to="9" pts_ch2="16" pts_paint="28" pts_fastb="0" pts_bench="22" ties="0" leads="0"/>
+    </totals>
+    <player uni="00" code="00" name="Manowitz,Keegan" checkname="MANOWITZ,KEEGAN" gp="1" gs="1" pos="G">
+      <stats fgm="3" fga="6" fgm3="1" fga3="3" ftm="2" fta="4" tp="9" blk="0" stl="1" ast="5" min="34" oreb="0" dreb="4" treb="4" pf="1" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="02" code="02" name="Fennell,Cam" checkname="FENNELL,CAM" gp="1" gs="1" pos="G">
+      <stats fgm="3" fga="13" fgm3="2" fga3="10" ftm="2" fta="2" tp="10" blk="0" stl="0" ast="2" min="22" oreb="2" dreb="2" treb="4" pf="1" tf="0" to="1" dq="0"/>
+    </player>
+    <player uni="04" code="04" name="Cannady,Deric" checkname="CANNADY,DERIC" gp="1" gs="1" pos="G">
+      <stats fgm="5" fga="11" fgm3="2" fga3="6" ftm="0" fta="0" tp="12" blk="0" stl="2" ast="2" min="29" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="1" dq="0"/>
+    </player>
+    <player uni="05" code="05" name="Matelic,Nate" checkname="MATELIC,NATE" gp="1" pos="F">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="11" code="11" name="Clark,Jack" checkname="CLARK,JACK" gp="1" pos="G">
+      <stats fgm="1" fga="2" fgm3="0" fga3="1" ftm="3" fta="4" tp="5" blk="0" stl="0" ast="4" min="13" oreb="2" dreb="2" treb="4" pf="1" tf="0" to="1" dq="0"/>
+    </player>
+    <player uni="12" code="12" name="Stowers,Colton" checkname="STOWERS,COLTON" gp="1" pos="F">
+      <stats fgm="2" fga="4" fgm3="2" fga3="3" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="12" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="13" code="13" name="Hall,Arlondo" checkname="HALL,ARLONDO" gp="0" pos="G"/>
+    <player uni="15" code="15" name="DeFur,AJ" checkname="DEFUR,AJ" gp="0" pos="F"/>
+    <player uni="24" code="24" name="Aigner,Wes" checkname="AIGNER,WES" gp="1" gs="1" pos="G">
+      <stats fgm="1" fga="4" fgm3="0" fga3="0" ftm="2" fta="2" tp="4" blk="1" stl="0" ast="0" min="27" oreb="0" dreb="3" treb="3" pf="2" tf="0" to="1" dq="0"/>
+    </player>
+    <player uni="30" code="30" name="Bos III,Tony" checkname="BOS III,TONY" gp="1" pos="F">
+      <stats fgm="3" fga="7" fgm3="3" fga3="7" ftm="0" fta="0" tp="9" blk="0" stl="1" ast="1" min="20" oreb="0" dreb="2" treb="2" pf="3" tf="0" to="1" dq="0"/>
+    </player>
+    <player uni="33" code="33" name="Flanagan,Max" checkname="FLANAGAN,MAX" gp="0" pos="F"/>
+    <player uni="34" code="34" name="Ellery,Kadyn" checkname="ELLERY,KADYN" gp="1" pos="C">
+      <stats fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="42" code="42" name="Rivas,Isaac" checkname="RIVAS,ISAAC" gp="1" gs="1" pos="C">
+      <stats fgm="7" fga="9" fgm3="0" fga3="0" ftm="1" fta="2" tp="15" blk="1" stl="1" ast="0" min="22" oreb="4" dreb="5" treb="9" pf="3" tf="0" to="3" dq="0"/>
+    </player>
+    <player uni="44" code="44" name="Candler,Dakota" checkname="CANDLER,DAKOTA" gp="1" pos="F">
+      <stats fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="2" min="14" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="0" dq="0"/>
+    </player>
+    <player uni="TM" code="TM" name="TEAM" checkname="TEAM" gp="1">
+      <stats oreb="3" dreb="5" treb="8" pf="0" tf="0" to="2" dq="0"/>
+    </player>
+  </team>
+  <plays format="tokens">
+    <period number="1" time="20:00">
+      <special vh="V" pts_to="6" pts_ch2="5" pts_paint="10" pts_fastb="2" pts_bench="3" ties="0" leads="0"/>
+      <special vh="H" pts_to="4" pts_ch2="15" pts_paint="18" pts_fastb="0" pts_bench="11" ties="0" leads="0"/>
+      <summary vh="V" fgm="7" fga="26" fgm3="2" fga3="10" ftm="10" fta="13" blk="5" stl="3" ast="5" oreb="5" dreb="11" treb="16" pf="5" tf="0" to="6"/>
+      <summary vh="H" fgm="15" fga="33" fgm3="6" fga3="15" ftm="0" fta="0" blk="2" stl="3" ast="9" oreb="6" dreb="14" treb="20" pf="9" tf="0" to="7"/>
+      <play vh="H" time="19:51" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="V" time="19:47" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="REBOUND" type="DEF"/>
+      <play vh="V" time="19:31" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="TURNOVER"/>
+      <play vh="H" time="19:00" uni="24" team="Wabash" checkname="AIGNER,WES" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="19:00" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="BLOCK"/>
+      <play vh="H" time="18:53" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="OFF"/>
+      <play vh="H" time="18:53" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="TIPIN" paint="Y" vscore="0" hscore="2"/>
+      <play vh="V" time="18:35" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="MISS" type="JUMPER"/>
+      <play vh="H" time="18:35" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="BLOCK"/>
+      <play vh="H" time="18:30" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="REBOUND" type="DEF"/>
+      <play vh="H" time="18:14" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="V" time="18:11" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="V" time="18:06" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="TURNOVER"/>
+      <play vh="H" time="18:06" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="STEAL"/>
+      <play vh="H" time="17:55" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="GOOD" type="LAYUP" paint="Y" vscore="0" hscore="4"/>
+      <play vh="H" time="17:45" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="FOUL"/>
+      <play vh="V" time="17:34" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="LAYUP" paint="Y" vscore="2" hscore="4"/>
+      <play vh="V" time="17:34" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="ASSIST"/>
+      <play vh="H" time="17:17" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="GOOD" type="3PTR" vscore="2" hscore="7"/>
+      <play vh="H" time="17:17" uni="02" team="Wabash" checkname="FENNELL,CAM" action="ASSIST"/>
+      <play vh="V" time="17:01" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="JUMPER" paint="Y"/>
+      <play vh="H" time="16:57" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="DEF"/>
+      <play vh="H" time="16:51" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="TURNOVER"/>
+      <play vh="V" time="16:50" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="OUT"/>
+      <play vh="V" time="16:50" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="IN"/>
+      <play vh="V" time="16:30" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="GOOD" type="3PTR" vscore="5" hscore="7"/>
+      <play vh="V" time="16:30" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="ASSIST"/>
+      <play vh="H" time="16:14" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="16:08" uni="02" team="Wabash" checkname="FENNELL,CAM" action="REBOUND" type="OFF"/>
+      <play vh="H" time="16:06" uni="02" team="Wabash" checkname="FENNELL,CAM" action="GOOD" type="LAYUP" paint="Y" vscore="5" hscore="9"/>
+      <play vh="V" time="15:56" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="MISS" type="3PTR"/>
+      <play vh="H" time="15:50" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="DEF"/>
+      <play vh="V" time="15:45" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="FOUL"/>
+      <play vh="V" time="15:45" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="H" time="15:45" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="SUB" type="OUT"/>
+      <play vh="H" time="15:45" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="SUB" type="OUT"/>
+      <play vh="H" time="15:45" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="IN"/>
+      <play vh="H" time="15:45" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="SUB" type="IN"/>
+      <play vh="V" time="15:45" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="SUB" type="OUT"/>
+      <play vh="V" time="15:45" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="OUT"/>
+      <play vh="V" time="15:45" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="IN"/>
+      <play vh="V" time="15:45" uni="15" team="MIL-U" checkname="STIPP,ELI" action="SUB" type="IN"/>
+      <play vh="H" time="15:41" uni="30" team="Wabash" checkname="BOS III,TONY" action="MISS" type="3PTR"/>
+      <play vh="H" time="15:38" uni="02" team="Wabash" checkname="FENNELL,CAM" action="REBOUND" type="OFF"/>
+      <play vh="H" time="15:35" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="GOOD" type="3PTR" vscore="5" hscore="12"/>
+      <play vh="H" time="15:35" uni="02" team="Wabash" checkname="FENNELL,CAM" action="ASSIST"/>
+      <play vh="V" time="15:04" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="TURNOVER"/>
+      <play vh="H" time="15:04" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="STEAL"/>
+      <play vh="H" time="14:42" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="MISS" type="JUMPER"/>
+      <play vh="V" time="14:39" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="REBOUND" type="DEF"/>
+      <play vh="V" time="14:30" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="MISS" type="3PTR"/>
+      <play vh="H" time="14:27" uni="02" team="Wabash" checkname="FENNELL,CAM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="14:11" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="V" time="14:08" uni="15" team="MIL-U" checkname="STIPP,ELI" action="REBOUND" type="DEF"/>
+      <play vh="H" time="13:59" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="FOUL"/>
+      <play vh="V" time="13:59" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="FT"/>
+      <play vh="V" time="13:59" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="H" time="13:59" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="OUT"/>
+      <play vh="H" time="13:59" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="OUT"/>
+      <play vh="H" time="13:59" uni="24" team="Wabash" checkname="AIGNER,WES" action="SUB" type="OUT"/>
+      <play vh="H" time="13:59" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="SUB" type="IN"/>
+      <play vh="H" time="13:59" uni="11" team="Wabash" checkname="CLARK,JACK" action="SUB" type="IN"/>
+      <play vh="H" time="13:59" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="SUB" type="IN"/>
+      <play vh="V" time="13:59" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="OUT"/>
+      <play vh="V" time="13:59" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="SUB" type="IN"/>
+      <play vh="V" time="13:59" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="FT" vscore="6" hscore="12"/>
+      <play vh="H" time="13:32" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="GOOD" type="LAYUP" paint="Y" vscore="6" hscore="14"/>
+      <play vh="H" time="13:32" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="ASSIST"/>
+      <play vh="V" time="13:15" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="3PTR"/>
+      <play vh="H" time="13:12" uni="11" team="Wabash" checkname="CLARK,JACK" action="REBOUND" type="DEF"/>
+      <play vh="H" time="12:51" uni="30" team="Wabash" checkname="BOS III,TONY" action="GOOD" type="3PTR" vscore="6" hscore="17"/>
+      <play vh="H" time="12:51" uni="11" team="Wabash" checkname="CLARK,JACK" action="ASSIST"/>
+      <play vh="H" time="12:32" uni="30" team="Wabash" checkname="BOS III,TONY" action="FOUL"/>
+      <play vh="V" time="12:32" uni="15" team="MIL-U" checkname="STIPP,ELI" action="MISS" type="FT"/>
+      <play vh="V" time="12:32" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="H" time="12:32" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="SUB" type="OUT"/>
+      <play vh="H" time="12:32" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="SUB" type="IN"/>
+      <play vh="V" time="12:32" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="OUT"/>
+      <play vh="V" time="12:32" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="IN"/>
+      <play vh="V" time="12:32" uni="15" team="MIL-U" checkname="STIPP,ELI" action="GOOD" type="FT" vscore="7" hscore="17"/>
+      <play vh="H" time="12:16" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="LAYUP" paint="Y" vscore="7" hscore="19"/>
+      <play vh="H" time="12:16" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="ASSIST"/>
+      <play vh="V" time="12:03" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="JUMPER"/>
+      <play vh="H" time="11:59" uni="30" team="Wabash" checkname="BOS III,TONY" action="REBOUND" type="DEF"/>
+      <play vh="H" time="11:42" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="MISS" type="3PTR"/>
+      <play vh="V" time="11:40" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="REBOUND" type="DEF"/>
+      <play vh="V" time="11:35" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="11:32" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="11:28" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="LAYUP" paint="Y" vscore="9" hscore="19"/>
+      <play vh="H" time="11:17" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="FOUL"/>
+      <play vh="H" time="11:17" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="TURNOVER"/>
+      <play vh="V" time="11:17" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="H" time="11:17" uni="11" team="Wabash" checkname="CLARK,JACK" action="SUB" type="OUT"/>
+      <play vh="H" time="11:17" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="OUT"/>
+      <play vh="H" time="11:17" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="IN"/>
+      <play vh="H" time="11:17" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="IN"/>
+      <play vh="V" time="11:17" uni="15" team="MIL-U" checkname="STIPP,ELI" action="SUB" type="OUT"/>
+      <play vh="V" time="11:17" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="IN"/>
+      <play vh="V" time="10:52" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="JUMPER" paint="Y"/>
+      <play vh="H" time="10:46" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="DEF"/>
+      <play vh="H" time="10:43" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="LAYUP" paint="Y" vscore="9" hscore="21"/>
+      <play vh="H" time="10:43" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="ASSIST"/>
+      <play vh="V" time="10:28" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="MISS" type="JUMPER"/>
+      <play vh="H" time="10:26" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="REBOUND" type="DEF"/>
+      <play vh="H" time="10:05" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="LAYUP" paint="Y" vscore="9" hscore="23"/>
+      <play vh="V" time="09:57" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="30SEC"/>
+      <play vh="H" time="09:57" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="SUB" type="OUT"/>
+      <play vh="H" time="09:57" uni="24" team="Wabash" checkname="AIGNER,WES" action="SUB" type="IN"/>
+      <play vh="V" time="09:43" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="3PTR"/>
+      <play vh="H" time="09:39" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="DEF"/>
+      <play vh="V" time="09:25" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="FOUL"/>
+      <play vh="V" time="09:25" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="SUB" type="OUT"/>
+      <play vh="V" time="09:25" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="09:25" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="SUB" type="OUT"/>
+      <play vh="V" time="09:25" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="OUT"/>
+      <play vh="V" time="09:25" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="IN"/>
+      <play vh="V" time="09:25" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="SUB" type="IN"/>
+      <play vh="V" time="09:25" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="IN"/>
+      <play vh="V" time="09:25" uni="14" team="MIL-U" checkname="HENSON,WYATT" action="SUB" type="IN"/>
+      <play vh="H" time="09:16" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="H" time="09:11" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="OFF"/>
+      <play vh="H" time="09:11" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="TIPIN" paint="Y" vscore="9" hscore="25"/>
+      <play vh="V" time="08:56" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="MISS" type="3PTR"/>
+      <play vh="H" time="08:56" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="08:34" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="08:34" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="BLOCK"/>
+      <play vh="V" time="08:31" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="REBOUND" type="DEF"/>
+      <play vh="V" time="08:26" uni="14" team="MIL-U" checkname="HENSON,WYATT" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="08:20" uni="24" team="Wabash" checkname="AIGNER,WES" action="REBOUND" type="DEF"/>
+      <play vh="H" time="08:12" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="MISS" type="3PTR"/>
+      <play vh="H" time="08:12" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="08:12" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="FOUL"/>
+      <play vh="H" time="08:12" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="OUT"/>
+      <play vh="H" time="08:12" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="OUT"/>
+      <play vh="H" time="08:12" uni="11" team="Wabash" checkname="CLARK,JACK" action="SUB" type="IN"/>
+      <play vh="H" time="08:12" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="IN"/>
+      <play vh="V" time="08:12" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="OUT"/>
+      <play vh="V" time="08:12" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="OUT"/>
+      <play vh="V" time="08:12" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="SUB" type="IN"/>
+      <play vh="V" time="08:12" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="IN"/>
+      <play vh="H" time="08:05" uni="30" team="Wabash" checkname="BOS III,TONY" action="GOOD" type="3PTR" vscore="9" hscore="28"/>
+      <play vh="H" time="08:05" uni="11" team="Wabash" checkname="CLARK,JACK" action="ASSIST"/>
+      <play vh="V" time="07:41" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="TURNOVER"/>
+      <play vh="V" time="07:41" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="V" time="07:41" uni="14" team="MIL-U" checkname="HENSON,WYATT" action="SUB" type="OUT"/>
+      <play vh="V" time="07:41" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="SUB" type="IN"/>
+      <play vh="H" time="07:14" uni="24" team="Wabash" checkname="AIGNER,WES" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="07:14" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="BLOCK"/>
+      <play vh="V" time="07:10" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="REBOUND" type="DEF"/>
+      <play vh="V" time="07:02" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="LAYUP" paint="Y" vscore="11" hscore="28"/>
+      <play vh="H" time="07:02" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="FOUL"/>
+      <play vh="H" time="07:02" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="SUB" type="OUT"/>
+      <play vh="H" time="07:02" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="SUB" type="IN"/>
+      <play vh="V" time="07:02" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="FT" vscore="12" hscore="28"/>
+      <play vh="H" time="07:02" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="SUB" type="OUT"/>
+      <play vh="H" time="07:02" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="IN"/>
+      <play vh="H" time="06:35" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="TURNOVER"/>
+      <play vh="V" time="06:35" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="STEAL"/>
+      <play vh="V" time="06:30" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="GOOD" type="LAYUP" paint="Y" vscore="14" hscore="28"/>
+      <play vh="V" time="06:30" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="ASSIST"/>
+      <play vh="H" time="06:06" uni="11" team="Wabash" checkname="CLARK,JACK" action="TURNOVER"/>
+      <play vh="V" time="06:06" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="STEAL"/>
+      <play vh="V" time="05:55" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="TURNOVER"/>
+      <play vh="H" time="05:55" uni="30" team="Wabash" checkname="BOS III,TONY" action="STEAL"/>
+      <play vh="H" time="05:55" uni="30" team="Wabash" checkname="BOS III,TONY" action="TURNOVER"/>
+      <play vh="H" time="05:55" uni="11" team="Wabash" checkname="CLARK,JACK" action="SUB" type="OUT"/>
+      <play vh="H" time="05:55" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="OUT"/>
+      <play vh="H" time="05:55" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="IN"/>
+      <play vh="H" time="05:55" uni="05" team="Wabash" checkname="MATELIC,NATE" action="SUB" type="IN"/>
+      <play vh="V" time="05:49" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="JUMPER"/>
+      <play vh="V" time="05:49" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="OFF"/>
+      <play vh="H" time="05:49" uni="24" team="Wabash" checkname="AIGNER,WES" action="FOUL"/>
+      <play vh="V" time="05:49" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="FT"/>
+      <play vh="V" time="05:49" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="V" time="05:49" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="FT" vscore="15" hscore="28"/>
+      <play vh="V" time="05:32" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="FOUL"/>
+      <play vh="H" time="05:25" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="MISS" type="3PTR"/>
+      <play vh="V" time="05:22" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="REBOUND" type="DEF"/>
+      <play vh="V" time="05:00" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="05:00" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="BLOCK"/>
+      <play vh="V" time="04:57" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="REBOUND" type="OFF"/>
+      <play vh="V" time="04:57" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="MISS" type="TIPIN" paint="Y"/>
+      <play vh="V" time="04:57" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="04:57" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="MISS" type="3PTR"/>
+      <play vh="V" time="04:57" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="OFF"/>
+      <play vh="H" time="04:57" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="FOUL"/>
+      <play vh="V" time="04:57" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="FT" vscore="16" hscore="28"/>
+      <play vh="H" time="04:57" uni="24" team="Wabash" checkname="AIGNER,WES" action="SUB" type="OUT"/>
+      <play vh="H" time="04:57" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="SUB" type="IN"/>
+      <play vh="V" time="04:48" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="FT" vscore="17" hscore="28"/>
+      <play vh="H" time="04:39" uni="02" team="Wabash" checkname="FENNELL,CAM" action="TURNOVER"/>
+      <play vh="V" time="04:39" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="STEAL"/>
+      <play vh="V" time="04:22" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="MISS" type="3PTR"/>
+      <play vh="H" time="04:20" uni="05" team="Wabash" checkname="MATELIC,NATE" action="REBOUND" type="DEF"/>
+      <play vh="H" time="04:14" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="V" time="04:11" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="04:08" uni="05" team="Wabash" checkname="MATELIC,NATE" action="FOUL"/>
+      <play vh="V" time="04:08" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="FT" fastb="Y" vscore="18" hscore="28"/>
+      <play vh="H" time="04:08" uni="05" team="Wabash" checkname="MATELIC,NATE" action="SUB" type="OUT"/>
+      <play vh="H" time="04:08" uni="24" team="Wabash" checkname="AIGNER,WES" action="SUB" type="IN"/>
+      <play vh="V" time="04:08" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="FT" fastb="Y" vscore="19" hscore="28"/>
+      <play vh="H" time="03:52" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="03:52" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="BLOCK"/>
+      <play vh="H" time="03:52" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="03:52" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="H" time="03:44" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="GOOD" type="3PTR" vscore="19" hscore="31"/>
+      <play vh="H" time="03:44" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="ASSIST"/>
+      <play vh="V" time="03:20" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="3PTR"/>
+      <play vh="H" time="03:19" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="03:19" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="OUT"/>
+      <play vh="H" time="03:19" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="IN"/>
+      <play vh="V" time="03:04" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="FOUL"/>
+      <play vh="H" time="02:56" uni="30" team="Wabash" checkname="BOS III,TONY" action="GOOD" type="3PTR" vscore="19" hscore="34"/>
+      <play vh="H" time="02:56" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="ASSIST"/>
+      <play vh="V" time="02:42" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="LAYUP" paint="Y" vscore="21" hscore="34"/>
+      <play vh="V" time="02:42" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="ASSIST"/>
+      <play vh="H" time="02:21" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="GOOD" type="LAYUP" paint="Y" vscore="21" hscore="36"/>
+      <play vh="V" time="02:07" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="GOOD" type="3PTR" vscore="24" hscore="36"/>
+      <play vh="V" time="02:07" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="ASSIST"/>
+      <play vh="H" time="01:31" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="01:31" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="BLOCK"/>
+      <play vh="H" time="01:31" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="H" time="01:31" uni="TM" team="Wabash" checkname="TEAM" action="TURNOVER"/>
+      <play vh="V" time="01:26" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="01:26" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="OUT"/>
+      <play vh="V" time="01:26" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="IN"/>
+      <play vh="V" time="01:26" uni="15" team="MIL-U" checkname="STIPP,ELI" action="SUB" type="IN"/>
+      <play vh="V" time="01:17" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="TURNOVER"/>
+      <play vh="H" time="01:17" uni="TM" team="Wabash" checkname="TEAM" action="TIMEOUT" type="30SEC"/>
+      <play vh="H" time="00:50" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="00:48" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="V" time="00:44" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="00:41" uni="30" team="Wabash" checkname="BOS III,TONY" action="REBOUND" type="DEF"/>
+      <play vh="H" time="00:27" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="00:25" uni="15" team="MIL-U" checkname="STIPP,ELI" action="REBOUND" type="DEF"/>
+      <play vh="H" time="00:02" uni="30" team="Wabash" checkname="BOS III,TONY" action="FOUL"/>
+      <play vh="V" time="00:02" uni="15" team="MIL-U" checkname="STIPP,ELI" action="GOOD" type="FT" vscore="25" hscore="36"/>
+      <play vh="V" time="00:02" uni="15" team="MIL-U" checkname="STIPP,ELI" action="GOOD" type="FT" vscore="26" hscore="36"/>
+      <play vh="V" time="00:02" uni="15" team="MIL-U" checkname="STIPP,ELI" action="SUB" type="OUT"/>
+      <play vh="V" time="00:02" uni="14" team="MIL-U" checkname="HENSON,WYATT" action="SUB" type="IN"/>
+      <clock time="00:00"/>
+    </period>
+    <period number="2" time="20:00">
+      <special vh="V" pts_to="4" pts_ch2="9" pts_paint="20" pts_fastb="4" pts_bench="7" ties="0" leads="0"/>
+      <special vh="H" pts_to="5" pts_ch2="1" pts_paint="10" pts_fastb="0" pts_bench="11" ties="0" leads="0"/>
+      <summary vh="V" fgm="13" fga="32" fgm3="3" fga3="16" ftm="4" fta="8" blk="3" stl="0" ast="2" oreb="9" dreb="11" treb="20" pf="12" tf="0" to="4"/>
+      <summary vh="H" fgm="11" fga="26" fgm3="4" fga3="15" ftm="10" fta="14" blk="1" stl="2" ast="7" oreb="6" dreb="12" treb="18" pf="7" tf="0" to="3"/>
+      <play vh="H" time="20:00" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="OUT"/>
+      <play vh="H" time="20:00" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="SUB" type="OUT"/>
+      <play vh="H" time="20:00" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="IN"/>
+      <play vh="H" time="20:00" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="SUB" type="IN"/>
+      <play vh="V" time="20:00" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="OUT"/>
+      <play vh="V" time="20:00" uni="14" team="MIL-U" checkname="HENSON,WYATT" action="SUB" type="OUT"/>
+      <play vh="V" time="20:00" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="SUB" type="IN"/>
+      <play vh="V" time="20:00" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="IN"/>
+      <play vh="H" time="19:34" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="FOUL"/>
+      <play vh="V" time="19:34" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="MISS" type="FT"/>
+      <play vh="V" time="19:34" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="V" time="19:34" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="MISS" type="FT"/>
+      <play vh="H" time="19:31" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="REBOUND" type="DEF"/>
+      <play vh="H" time="19:03" uni="TM" team="Wabash" checkname="TEAM" action="TURNOVER"/>
+      <play vh="V" time="18:42" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="JUMPER"/>
+      <play vh="V" time="18:32" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="REBOUND" type="OFF"/>
+      <play vh="V" time="18:32" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="TIPIN" paint="Y" vscore="28" hscore="36"/>
+      <play vh="H" time="18:11" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="H" time="18:11" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="18:11" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="FOUL"/>
+      <play vh="H" time="18:07" uni="24" team="Wabash" checkname="AIGNER,WES" action="TURNOVER"/>
+      <play vh="V" time="17:51" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="GOOD" type="LAYUP" paint="Y" vscore="30" hscore="36"/>
+      <play vh="V" time="17:33" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="FOUL"/>
+      <play vh="H" time="17:33" uni="24" team="Wabash" checkname="AIGNER,WES" action="GOOD" type="FT" vscore="30" hscore="37"/>
+      <play vh="H" time="17:33" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="OUT"/>
+      <play vh="H" time="17:33" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="SUB" type="OUT"/>
+      <play vh="H" time="17:33" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="IN"/>
+      <play vh="H" time="17:33" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="SUB" type="IN"/>
+      <play vh="H" time="17:33" uni="24" team="Wabash" checkname="AIGNER,WES" action="GOOD" type="FT" vscore="30" hscore="38"/>
+      <play vh="V" time="17:17" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="MISS" type="3PTR"/>
+      <play vh="H" time="17:14" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="REBOUND" type="DEF"/>
+      <play vh="H" time="17:11" uni="24" team="Wabash" checkname="AIGNER,WES" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="17:07" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="REBOUND" type="DEF"/>
+      <play vh="V" time="17:04" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="32" hscore="38"/>
+      <play vh="V" time="17:04" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="ASSIST"/>
+      <play vh="H" time="16:48" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="GOOD" type="JUMPER" vscore="32" hscore="40"/>
+      <play vh="H" time="16:31" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="FOUL"/>
+      <play vh="H" time="16:31" uni="24" team="Wabash" checkname="AIGNER,WES" action="SUB" type="OUT"/>
+      <play vh="H" time="16:31" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="SUB" type="IN"/>
+      <play vh="V" time="16:31" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="SUB" type="OUT"/>
+      <play vh="V" time="16:31" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="IN"/>
+      <play vh="V" time="16:18" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="MISS" type="3PTR"/>
+      <play vh="V" time="16:14" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="16:14" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="TIPIN" paint="Y" vscore="34" hscore="40"/>
+      <play vh="V" time="15:52" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="FOUL"/>
+      <play vh="V" time="15:52" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="V" time="15:52" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="OUT"/>
+      <play vh="V" time="15:52" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="IN"/>
+      <play vh="H" time="15:38" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="GOOD" type="3PTR" vscore="34" hscore="43"/>
+      <play vh="H" time="15:38" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="ASSIST"/>
+      <play vh="V" time="15:20" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="MISS" type="3PTR"/>
+      <play vh="H" time="15:18" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="REBOUND" type="DEF"/>
+      <play vh="V" time="15:09" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="FOUL"/>
+      <play vh="H" time="14:58" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="GOOD" type="LAYUP" paint="Y" vscore="34" hscore="45"/>
+      <play vh="V" time="14:37" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="TURNOVER"/>
+      <play vh="H" time="14:37" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="STEAL"/>
+      <play vh="H" time="14:15" uni="30" team="Wabash" checkname="BOS III,TONY" action="MISS" type="3PTR"/>
+      <play vh="H" time="14:11" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="REBOUND" type="OFF"/>
+      <play vh="H" time="14:09" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="14:09" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="BLOCK"/>
+      <play vh="H" time="14:07" uni="30" team="Wabash" checkname="BOS III,TONY" action="FOUL"/>
+      <play vh="V" time="14:07" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="FT" fastb="Y" vscore="35" hscore="45"/>
+      <play vh="H" time="14:07" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="OUT"/>
+      <play vh="H" time="14:07" uni="44" team="Wabash" checkname="CANDLER,DAKOTA" action="SUB" type="OUT"/>
+      <play vh="H" time="14:07" uni="11" team="Wabash" checkname="CLARK,JACK" action="SUB" type="IN"/>
+      <play vh="H" time="14:07" uni="34" team="Wabash" checkname="ELLERY,KADYN" action="SUB" type="IN"/>
+      <play vh="V" time="14:07" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="14:07" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="OUT"/>
+      <play vh="V" time="14:07" uni="15" team="MIL-U" checkname="STIPP,ELI" action="SUB" type="IN"/>
+      <play vh="V" time="14:07" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="IN"/>
+      <play vh="V" time="14:07" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="FT" fastb="Y" vscore="36" hscore="45"/>
+      <play vh="V" time="14:05" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="13:51" uni="30" team="Wabash" checkname="BOS III,TONY" action="MISS" type="3PTR"/>
+      <play vh="V" time="13:49" uni="15" team="MIL-U" checkname="STIPP,ELI" action="REBOUND" type="DEF"/>
+      <play vh="V" time="13:39" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="GOOD" type="3PTR" vscore="39" hscore="45"/>
+      <play vh="H" time="13:17" uni="30" team="Wabash" checkname="BOS III,TONY" action="MISS" type="3PTR"/>
+      <play vh="V" time="13:14" uni="15" team="MIL-U" checkname="STIPP,ELI" action="REBOUND" type="DEF"/>
+      <play vh="V" time="13:08" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="3PTR"/>
+      <play vh="H" time="13:08" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEF"/>
+      <play vh="V" time="13:08" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="FOUL"/>
+      <play vh="H" time="13:08" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="OUT"/>
+      <play vh="H" time="13:08" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="IN"/>
+      <play vh="H" time="12:37" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="V" time="12:37" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="BLOCK"/>
+      <play vh="V" time="12:32" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="V" time="12:31" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="12:28" uni="11" team="Wabash" checkname="CLARK,JACK" action="REBOUND" type="DEF"/>
+      <play vh="H" time="12:22" uni="02" team="Wabash" checkname="FENNELL,CAM" action="GOOD" type="3PTR" vscore="39" hscore="48"/>
+      <play vh="H" time="12:22" uni="11" team="Wabash" checkname="CLARK,JACK" action="ASSIST"/>
+      <play vh="V" time="11:59" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="MISS" type="JUMPER" paint="Y"/>
+      <play vh="V" time="11:53" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="11:53" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="TIPIN" paint="Y" vscore="41" hscore="48"/>
+      <play vh="H" time="11:32" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="GOOD" type="LAYUP" paint="Y" vscore="41" hscore="50"/>
+      <play vh="H" time="11:08" uni="02" team="Wabash" checkname="FENNELL,CAM" action="FOUL"/>
+      <play vh="V" time="11:08" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="H" time="11:08" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="SUB" type="OUT"/>
+      <play vh="H" time="11:08" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="IN"/>
+      <play vh="V" time="11:08" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="MISS" type="FT"/>
+      <play vh="V" time="11:08" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="V" time="11:08" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="GOOD" type="FT" vscore="42" hscore="50"/>
+      <play vh="H" time="10:46" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="MISS" type="3PTR"/>
+      <play vh="H" time="10:42" uni="11" team="Wabash" checkname="CLARK,JACK" action="REBOUND" type="OFF"/>
+      <play vh="H" time="10:40" uni="02" team="Wabash" checkname="FENNELL,CAM" action="MISS" type="3PTR"/>
+      <play vh="V" time="10:40" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="10:39" uni="34" team="Wabash" checkname="ELLERY,KADYN" action="FOUL"/>
+      <play vh="V" time="10:18" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="GOOD" type="3PTR" vscore="45" hscore="50"/>
+      <play vh="V" time="10:18" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="ASSIST"/>
+      <play vh="H" time="09:46" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="GOOD" type="3PTR" vscore="45" hscore="53"/>
+      <play vh="H" time="09:46" uni="11" team="Wabash" checkname="CLARK,JACK" action="ASSIST"/>
+      <play vh="V" time="09:31" uni="15" team="MIL-U" checkname="STIPP,ELI" action="MISS" type="JUMPER" paint="Y"/>
+      <play vh="H" time="09:28" uni="02" team="Wabash" checkname="FENNELL,CAM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="09:09" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="MISS" type="3PTR"/>
+      <play vh="H" time="09:08" uni="11" team="Wabash" checkname="CLARK,JACK" action="REBOUND" type="OFF"/>
+      <play vh="V" time="09:08" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="FOUL"/>
+      <play vh="H" time="09:08" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="OUT"/>
+      <play vh="H" time="09:08" uni="34" team="Wabash" checkname="ELLERY,KADYN" action="SUB" type="OUT"/>
+      <play vh="H" time="09:08" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="SUB" type="IN"/>
+      <play vh="H" time="09:08" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="SUB" type="IN"/>
+      <play vh="V" time="09:08" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="OUT"/>
+      <play vh="V" time="09:08" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="09:08" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="IN"/>
+      <play vh="V" time="09:08" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="SUB" type="IN"/>
+      <play vh="H" time="08:58" uni="11" team="Wabash" checkname="CLARK,JACK" action="MISS" type="3PTR"/>
+      <play vh="H" time="08:56" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="OFF"/>
+      <play vh="H" time="08:54" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="MISS" type="JUMPER" paint="Y"/>
+      <play vh="H" time="08:52" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="OFF"/>
+      <play vh="V" time="08:52" uni="15" team="MIL-U" checkname="STIPP,ELI" action="FOUL"/>
+      <play vh="H" time="08:52" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="MISS" type="FT"/>
+      <play vh="H" time="08:52" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="V" time="08:52" uni="15" team="MIL-U" checkname="STIPP,ELI" action="SUB" type="OUT"/>
+      <play vh="V" time="08:52" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="SUB" type="IN"/>
+      <play vh="H" time="08:52" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="FT" vscore="45" hscore="54"/>
+      <play vh="V" time="08:36" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="MISS" type="3PTR"/>
+      <play vh="H" time="08:33" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="REBOUND" type="DEF"/>
+      <play vh="V" time="08:12" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="FOUL"/>
+      <play vh="H" time="08:12" uni="11" team="Wabash" checkname="CLARK,JACK" action="GOOD" type="FT" vscore="45" hscore="55"/>
+      <play vh="H" time="08:12" uni="12" team="Wabash" checkname="STOWERS,COLTON" action="SUB" type="OUT"/>
+      <play vh="H" time="08:12" uni="24" team="Wabash" checkname="AIGNER,WES" action="SUB" type="IN"/>
+      <play vh="V" time="08:12" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="SUB" type="OUT"/>
+      <play vh="V" time="08:12" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="SUB" type="IN"/>
+      <play vh="H" time="08:12" uni="11" team="Wabash" checkname="CLARK,JACK" action="GOOD" type="FT" vscore="45" hscore="56"/>
+      <play vh="V" time="07:50" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="LAYUP" paint="Y" vscore="47" hscore="56"/>
+      <play vh="H" time="07:18" uni="11" team="Wabash" checkname="CLARK,JACK" action="GOOD" type="JUMPER" vscore="47" hscore="58"/>
+      <play vh="V" time="07:01" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="GOOD" type="LAYUP" paint="Y" vscore="49" hscore="58"/>
+      <play vh="V" time="07:00" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="30SEC"/>
+      <play vh="V" time="07:00" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="V" time="07:00" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="OUT"/>
+      <play vh="V" time="07:00" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="IN"/>
+      <play vh="H" time="06:44" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="TURNOVER"/>
+      <play vh="V" time="06:44" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="V" time="06:31" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="TURNOVER"/>
+      <play vh="V" time="06:31" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="OUT"/>
+      <play vh="V" time="06:31" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="SUB" type="IN"/>
+      <play vh="V" time="06:11" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="FOUL"/>
+      <play vh="H" time="06:11" uni="11" team="Wabash" checkname="CLARK,JACK" action="GOOD" type="FT" vscore="49" hscore="59"/>
+      <play vh="H" time="06:10" uni="11" team="Wabash" checkname="CLARK,JACK" action="MISS" type="FT"/>
+      <play vh="V" time="06:08" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="05:55" uni="11" team="Wabash" checkname="CLARK,JACK" action="FOUL"/>
+      <play vh="H" time="05:55" uni="11" team="Wabash" checkname="CLARK,JACK" action="SUB" type="OUT"/>
+      <play vh="H" time="05:55" uni="30" team="Wabash" checkname="BOS III,TONY" action="SUB" type="IN"/>
+      <play vh="V" time="05:48" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="3PTR"/>
+      <play vh="H" time="05:45" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="REBOUND" type="DEF"/>
+      <play vh="H" time="05:20" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="MISS" type="3PTR"/>
+      <play vh="V" time="05:17" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="V" time="05:07" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="05:07" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="04:39" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="MISS" type="3PTR"/>
+      <play vh="V" time="04:37" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="V" time="04:28" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="GOOD" type="LAYUP" paint="Y" vscore="51" hscore="59"/>
+      <play vh="H" time="04:00" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="V" time="04:00" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="BLOCK"/>
+      <play vh="V" time="03:56" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="REBOUND" type="DEF"/>
+      <play vh="V" time="03:49" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="TURNOVER"/>
+      <play vh="H" time="03:49" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="STEAL"/>
+      <play vh="H" time="03:40" uni="TM" team="Wabash" checkname="TEAM" action="TIMEOUT" type="30SEC"/>
+      <play vh="V" time="03:40" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="MEDIA"/>
+      <play vh="H" time="03:40" uni="04" team="Wabash" checkname="CANNADY,DERIC" action="SUB" type="OUT"/>
+      <play vh="H" time="03:40" uni="02" team="Wabash" checkname="FENNELL,CAM" action="SUB" type="IN"/>
+      <play vh="H" time="03:25" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="DUNK" paint="Y" vscore="51" hscore="61"/>
+      <play vh="H" time="03:25" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="ASSIST"/>
+      <play vh="V" time="03:07" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="MISS" type="3PTR"/>
+      <play vh="H" time="03:03" uni="24" team="Wabash" checkname="AIGNER,WES" action="REBOUND" type="DEF"/>
+      <play vh="V" time="02:57" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="FOUL"/>
+      <play vh="H" time="02:57" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="MISS" type="FT"/>
+      <play vh="H" time="02:57" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEADB"/>
+      <play vh="V" time="02:57" uni="01" team="MIL-U" checkname="AYDELOTT,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="02:57" uni="04" team="MIL-U" checkname="WINKLER,IAN" action="SUB" type="OUT"/>
+      <play vh="V" time="02:57" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="SUB" type="IN"/>
+      <play vh="V" time="02:57" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="IN"/>
+      <play vh="H" time="02:56" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="MISS" type="FT"/>
+      <play vh="V" time="02:53" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="REBOUND" type="DEF"/>
+      <play vh="H" time="02:45" uni="24" team="Wabash" checkname="AIGNER,WES" action="FOUL"/>
+      <play vh="V" time="02:45" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="FT" vscore="52" hscore="61"/>
+      <play vh="V" time="02:44" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="MISS" type="FT"/>
+      <play vh="H" time="02:42" uni="24" team="Wabash" checkname="AIGNER,WES" action="REBOUND" type="DEF"/>
+      <play vh="H" time="02:29" uni="42" team="Wabash" checkname="RIVAS,ISAAC" action="GOOD" type="LAYUP" paint="Y" vscore="52" hscore="63"/>
+      <play vh="H" time="02:29" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="ASSIST"/>
+      <play vh="V" time="02:17" uni="11" team="MIL-U" checkname="TYUS,RYHEEM" action="GOOD" type="LAYUP" paint="Y" vscore="54" hscore="63"/>
+      <play vh="V" time="02:17" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="30SEC"/>
+      <play vh="V" time="02:17" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="02:17" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="IN"/>
+      <play vh="H" time="01:49" uni="02" team="Wabash" checkname="FENNELL,CAM" action="GOOD" type="3PTR" vscore="54" hscore="66"/>
+      <play vh="H" time="01:49" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="ASSIST"/>
+      <play vh="V" time="01:35" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="GOOD" type="LAYUP" paint="Y" vscore="56" hscore="66"/>
+      <play vh="V" time="01:30" uni="TM" team="MIL-U" checkname="TEAM" action="TIMEOUT" type="TEAM"/>
+      <play vh="V" time="01:23" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="FOUL"/>
+      <play vh="H" time="01:23" uni="02" team="Wabash" checkname="FENNELL,CAM" action="GOOD" type="FT" vscore="56" hscore="67"/>
+      <play vh="V" time="01:23" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="OUT"/>
+      <play vh="V" time="01:23" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="IN"/>
+      <play vh="H" time="01:23" uni="02" team="Wabash" checkname="FENNELL,CAM" action="GOOD" type="FT" vscore="56" hscore="68"/>
+      <play vh="V" time="01:14" uni="00" team="MIL-U" checkname="MAY,DAMONTAE" action="MISS" type="LAYUP" paint="Y"/>
+      <play vh="H" time="01:14" uni="24" team="Wabash" checkname="AIGNER,WES" action="BLOCK"/>
+      <play vh="V" time="01:14" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="01:10" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="3PTR"/>
+      <play vh="V" time="01:08" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="REBOUND" type="OFF"/>
+      <play vh="V" time="01:08" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="TURNOVER"/>
+      <play vh="V" time="01:08" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="OUT"/>
+      <play vh="V" time="01:08" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="IN"/>
+      <play vh="H" time="01:03" uni="TM" team="Wabash" checkname="TEAM" action="TIMEOUT" type="30SEC"/>
+      <play vh="V" time="00:52" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="FOUL"/>
+      <play vh="H" time="00:52" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="GOOD" type="FT" vscore="56" hscore="69"/>
+      <play vh="V" time="00:52" uni="08" team="MIL-U" checkname="NOYES,MCGRADY" action="SUB" type="OUT"/>
+      <play vh="V" time="00:52" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="SUB" type="IN"/>
+      <play vh="H" time="00:52" uni="00" team="Wabash" checkname="MANOWITZ,KEEGAN" action="GOOD" type="FT" vscore="56" hscore="70"/>
+      <play vh="V" time="00:45" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="3PTR"/>
+      <play vh="V" time="00:43" uni="TM" team="MIL-U" checkname="TEAM" action="REBOUND" type="OFF"/>
+      <play vh="V" time="00:40" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="3PTR"/>
+      <play vh="V" time="00:35" uni="32" team="MIL-U" checkname="ORIGLIASSO,PAT" action="REBOUND" type="OFF"/>
+      <play vh="V" time="00:34" uni="22" team="MIL-U" checkname="NICHOLS,CADEN" action="MISS" type="3PTR"/>
+      <play vh="V" time="00:30" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="REBOUND" type="OFF"/>
+      <play vh="V" time="00:28" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="3PTR"/>
+      <play vh="V" time="00:26" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="REBOUND" type="OFF"/>
+      <play vh="V" time="00:25" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="GOOD" type="3PTR" vscore="59" hscore="70"/>
+      <play vh="H" time="00:14" uni="24" team="Wabash" checkname="AIGNER,WES" action="GOOD" type="LAYUP" paint="Y" vscore="59" hscore="72"/>
+      <play vh="H" time="00:14" uni="30" team="Wabash" checkname="BOS III,TONY" action="ASSIST"/>
+      <play vh="V" time="00:05" uni="21" team="MIL-U" checkname="STELLWAGEN,JACOB" action="MISS" type="3PTR"/>
+      <play vh="H" time="00:05" uni="TM" team="Wabash" checkname="TEAM" action="REBOUND" type="DEF"/>
+      <clock time="00:00"/>
+    </period>
+  </plays>
+</bbgame>

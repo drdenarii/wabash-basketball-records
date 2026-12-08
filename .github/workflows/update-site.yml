@@ -1,0 +1,75 @@
+name: Import games and publish site
+
+# Runs when someone adds a game XML to incoming/ (or changes the code/data),
+# and can be started by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Import new game XML files
+        run: |
+          shopt -s nullglob nocaseglob
+          files=(incoming/*.xml)
+          if [ ${#files[@]} -gt 0 ]; then
+            python tools/import_xml.py "${files[@]}"
+            mkdir -p data/xml
+            git mv -k "${files[@]}" data/xml/ 2>/dev/null || mv "${files[@]}" data/xml/
+          fi
+
+      - name: Rebuild records and check for new records
+        run: python tools/build.py | tee build-log.txt
+
+      - name: Show record alerts in the run summary
+        run: |
+          echo '## Build result' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          cat build-log.txt >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save imported games back to the repo
+        run: |
+          git config user.name "records-bot"
+          git config user.email "records-bot@users.noreply.github.com"
+          git add -A data site/data incoming
+          if ! git diff --cached --quiet; then
+            git commit -m "Import games and rebuild records [skip ci]"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
