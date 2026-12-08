@@ -274,7 +274,7 @@ function opponent(id) {
 }
 
 function notes() {
-  const label = { date: "Game date corrected", record_date: "Record date guessed", career_total_mismatch: "Career total mismatch", skipped_game: "Game not added" };
+  const label = { date: "Game date corrected", record_date: "Record date guessed", career_total_mismatch: "Career total mismatch", skipped_game: "Game not added", box_bad: "Box score left out", box_name: "Box score name not matched", box_count: "Box scores missing", box_total_diff: "Box scores vs season totals" };
   let h = `<h1>Data notes</h1><p class="muted">Things the import fixed or could not be sure about in the old Stat Crew data. Worth a look by the SID; none of them change any win-loss record.</p>
   <div class="scroll"><table><tr><th class="l">Type</th><th class="l">Item</th><th class="l">Detail</th></tr>`;
   D.issues.forEach(i => (h += `<tr><td class="l">${label[i.type] || i.type}</td><td class="l">${esc(i.player || i.game || i.list || "")}</td><td class="l">${esc(i.detail)}</td></tr>`));

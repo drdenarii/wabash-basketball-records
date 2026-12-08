@@ -167,11 +167,76 @@ def main():
             s["gs"] += line.get("gs", 0)
             s["fo"] += 1 if line.get("pf", 0) >= 5 else 0
             p["games"].append({"game_id": gid, "date": g["date"], "season": g["season"],
-                               "opponent": g["opponent"], "loc": g["loc"],
+                               "opponent": g["opponent"], "loc": g["loc"], "source": "xml",
                                **{k: line.get(k, 0) for k in COUNT_KEYS if k not in ("gp",)}})
     for season, t in new_team.items():
         t["season"] = season
         team_seasons[season] = t
+
+    # ------------------------------------------------ HTML box scores (1999-00 on)
+    def nkey(n):
+        return re.sub(r"[^a-z]", "", n.lower())
+    game_by_date = {(g["season"], g.get("date")): g for g in results if g.get("source") == "legacy"}
+    box_games = []
+    for f in sorted((ROOT / "data" / "boxscores").glob("*.json")):
+        season = f.stem
+        if season not in legacy_seasons:
+            continue
+        roster = [p for p in players if any(s["season"] == season for s in p["seasons"])]
+        exact = {nkey(p["name"]): p for p in roster}
+        by_last = defaultdict(list)
+        for p in roster:
+            by_last[nkey(p["name"].split()[-1])].append(p)
+        sums = defaultdict(lambda: defaultdict(int))
+        boxes = json.loads(f.read_text())
+        unmatched = set()
+        for b in boxes:
+            if not b["players"]:
+                continue
+            psum = sum(l.get("pts", 0) for l in b["players"])
+            if psum != b["wab"]:
+                issues.append({"type": "box_bad", "game": b["date"],
+                               "detail": f"Box score vs {b['opponent']} ({b.get('file','')}): player points add to {psum} but Wabash scored {b['wab']}. Player lines from this game are left out."})
+                continue
+            gid = f"{b['date']}-{slug(b['opponent'])}"
+            res = game_by_date.get((season, b["date"]))
+            if res is not None:
+                res["game_id"] = gid
+                res["box"] = True
+            box_games.append({**b, "game_id": gid})
+            for line in b["players"]:
+                p = exact.get(nkey(line["name"]))
+                if p is None:
+                    cands = by_last.get(nkey(line["name"].split()[-1]), [])
+                    p = cands[0] if len(cands) == 1 else None
+                if p is None:
+                    unmatched.add(line["name"])
+                    continue
+                for k in ("pts", "reb", "ast"):
+                    sums[p["id"]][k] += line.get(k, 0)
+                sums[p["id"]]["gp"] += 1
+                p["games"].append({"game_id": gid, "date": b["date"], "season": season,
+                                   "opponent": b["opponent"],
+                                   "loc": "home" if b["wabash_home"] else "away",
+                                   "source": "box",
+                                   **{k: line.get(k, 0) for k in COUNT_KEYS if k != "gp"}})
+        if unmatched:
+            issues.append({"type": "box_name", "game": season,
+                           "detail": "Box-score names not matched to a player on that season's roster: "
+                                     + ", ".join(sorted(unmatched))})
+        n_results = sum(1 for g in results if g["season"] == season)
+        if len(boxes) != n_results:
+            issues.append({"type": "box_count", "game": season,
+                           "detail": f"{len(boxes)} box scores for {n_results} games; game logs for this season are incomplete."})
+        for pid, t in sums.items():
+            s_ = next(x for x in by_id[pid]["seasons"] if x["season"] == season)
+            diffs = [f"{k} {t[k]} vs {s_[k]}" for k in ("pts", "reb", "ast") if t[k] != s_[k]]
+            if diffs and len(boxes) == n_results:
+                issues.append({"type": "box_total_diff", "player": by_id[pid]["name"],
+                               "detail": f"{season}: box scores add up to " + ", ".join(diffs)
+                                         + " (box scores vs season totals)."})
+    for p in players:
+        p["games"].sort(key=lambda g: g["date"])
 
     # ------------------------------------------------ team season W-L etc.
     wl = defaultdict(lambda: {"w": 0, "l": 0, "t": 0, "cw": 0, "cl": 0, "pf": 0, "pa": 0, "n": 0})
@@ -250,18 +315,26 @@ def main():
         key, mins = game_key(lst["title"])
         if not key:
             continue
-        entries = [{"value": e["value_num"], "player": e["player"],
-                    "player_id": pid_by_name.get(e["player"].lower()),
+        def fixname(n):
+            if "," in n:
+                last, first = [x.strip() for x in n.split(",", 1)]
+                n = f"{first} {last}"
+            return n
+        entries = [{"value": e["value_num"], "player": fixname(e["player"]),
+                    "player_id": pid_by_name.get(fixname(e["player"]).lower()),
                     "opponent": e["opponent"], "date": e.get("date"), "detail": e.get("note", ""),
                     "source": "legacy"} for e in lst["entries"] if e["value_num"] is not None]
+        have = {(e["player_id"], e["date"]) for e in entries if e.get("player_id") and e.get("date")}
         for p in players:
             for g in p["games"]:
+                if (p["id"], g["date"]) in have:
+                    continue  # already in the Stat Crew list
                 v = game_value(g, key, mins)
                 if v is not None:
                     entries.append({"value": v, "player": p["name"], "player_id": p["id"],
                                     "opponent": g["opponent"], "date": g["date"],
                                     "game_id": g["game_id"], "detail": shot_detail(g, key),
-                                    "source": "xml"})
+                                    "source": g.get("source", "xml")})
         add_list("game", lst["title"], entries,
                  unit="pct" if key.endswith("_pct") else None)
     for lst in grecs["team"]:
@@ -271,6 +344,15 @@ def main():
         entries = [{"value": e["value_num"], "opponent": e["opponent"], "date": e.get("date"),
                     "detail": e.get("note", ""), "source": "legacy"}
                    for e in lst["entries"] if e["value_num"] is not None]
+        have = {e["date"] for e in entries if e.get("date")}
+        for g in box_games:
+            if g["date"] in have or not g.get("team"):
+                continue
+            v = game_value(g["team"], key, mins)
+            if v is not None:
+                entries.append({"value": v, "opponent": g["opponent"], "date": g["date"],
+                                "game_id": g["game_id"], "detail": shot_detail(g["team"], key),
+                                "source": "box"})
         for g in imported:
             v = game_value(g["team"], key, mins)
             if v is not None:
